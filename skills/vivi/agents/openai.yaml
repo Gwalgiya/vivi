@@ -1,7 +1,7 @@
 interface:
   display_name: vivi
-  short_description: 按指定风格润色简体中文，以作者视角整合观点，支持扩展风格档案与文末资料。
-  default_prompt: 请使用 $vivi 润色下面的简体中文稿件，去 AI 味、改善结构和表达，以我的视角整合观点，参考资料放文末，直接给出终稿。
+  short_description: 面向普通人润色简体中文，整合作者观点，事件分析首尾呼应，支持指定与扩展风格。
+  default_prompt: 请使用 $vivi 润色下面的简体中文稿件，去 AI 味、改善结构和表达，以我的视角向普通人解释问题、表达观点；事件分析先交代背景再提问、拆解并回答，参考资料放文末，直接给出终稿。
   icon_small: ./assets/icon.png
   icon_large: ./assets/icon.png
 policy:
