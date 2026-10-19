@@ -1,6 +1,6 @@
 # vivi
 
-面向简体中文稿件的编辑 Skill，当前版本为 **0.3.0-beta**。
+面向简体中文稿件的编辑 Skill，当前版本为 **0.4.0-beta**。
 
 ## 功能
 
@@ -24,6 +24,22 @@
 
 也可指定“轻改”“标准润色”“重整结构”或“只检查，不改写全文”。具体调用语法以目标 Agent 为准。
 
+## 指定表述风格
+
+> 使用 $vivi，以文艺、克制的风格润色下面的文章，保留原意。
+
+> 使用 $vivi，以幽默风格润色，笑点不要太密，参考资料放文末。
+
+已提供“文艺”“幽默”两份通用起始档案，尚非个人语料蒸馏结果。可以指定轻度、中度或鲜明的风格，也可给出主风格与修饰条件。没有预设的风格会按用户描述应用；未指定风格时不自动套预设。
+
+## 让其他 Agent 提交风格
+
+按 [风格接口](skills/vivi/references/style-interface.md)，让蒸馏 Agent 使用 [JSON 模板](skills/vivi/styles/profile-template.json) 生成独立档案，并附 [索引](skills/vivi/styles/index.json) 的新增或更新项。
+
+每份档案包含可执行规则、原因与例外、强度、前后对照、来源状态和版本。用户明确导入或启用时，校验后与索引一起更新，并记入优化日志。按附件风格改一篇文章，不自动改变长期档案。
+
+可选结构校验：`python3 skills/vivi/scripts/validate_styles.py`。只用 Python 3 标准库；无代码执行能力的 Agent 也可按字段约定检查并读取档案。
+
 ## 文件
 
 - `skills/vivi/SKILL.md`：核心指令、编辑边界和流程。
@@ -31,6 +47,9 @@
 - `skills/vivi/references/resonance.md`：人情味与共鸣的编辑方法。
 - `skills/vivi/references/examples.md`：正反例与边界。
 - `skills/vivi/references/sources.md`：项目参考、研究来源与适用限制。
+- `skills/vivi/references/style-interface.md`：风格蒸馏提交、导入与升级约定。
+- `skills/vivi/styles/`：索引、风格档案与模板，按需加载。
+- `skills/vivi/scripts/validate_styles.py`：索引与档案结构校验。
 - [优化日志](skills/vivi/references/optimization-log.md)：版本优化、用户反馈与验证范围。
 - `skills/vivi/agents/openai.yaml`：可选界面元数据。
 - `skills/vivi/assets/icon.png`：图标。

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "replace-with-style-id",
+  "name": "替换为风格名称",
+  "version": "0.1.0",
+  "status": "draft",
+  "language": "zh-CN",
+  "aliases": [],
+  "applicable_genres": [
+    "填写适用文体"
+  ],
+  "default_intensity": "moderate",
+  "intensity_guidance": {
+    "light": "填写轻度做法",
+    "moderate": "填写标准做法",
+    "strong": "填写鲜明做法及边界"
+  },
+  "rules": [
+    {
+      "dimension": "用词或句式等",
+      "instruction": "填写可执行规则，避免只写高级、自然、有文采",
+      "reason": "说明效果或依据",
+      "exceptions": [
+        "说明保留条件"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "before": "填写自拟或获准使用的原句",
+      "after": "填写保留事实和立场的改句",
+      "why": "解释这项改动如何体现风格"
+    }
+  ],
+  "sources": [
+    {
+      "type": "distilled_samples",
+      "reference": "样本ID或描述，不放原始敏感语料",
+      "evidence_status": "inferred"
+    }
+  ],
+  "notes": "替换所有占位文字；用户要求启用时再设 active 并注册索引。"
+}

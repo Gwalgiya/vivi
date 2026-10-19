@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "literary",
+      "name": "文艺",
+      "aliases": [
+        "文学感",
+        "文学化"
+      ],
+      "path": "literary.json",
+      "version": "1.0.0",
+      "status": "active"
+    },
+    {
+      "id": "humorous",
+      "name": "幽默",
+      "aliases": [
+        "诙谐",
+        "幽默风趣"
+      ],
+      "path": "humorous.json",
+      "version": "1.0.0",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "literary",
+  "name": "文艺",
+  "version": "1.0.0",
+  "status": "active",
+  "language": "zh-CN",
+  "aliases": [
+    "文学感",
+    "文学化"
+  ],
+  "applicable_genres": [
+    "散文",
+    "杂文",
+    "个人叙事",
+    "评论"
+  ],
+  "default_intensity": "moderate",
+  "intensity_guidance": {
+    "light": "主要调整用词和节奏，保留原有形状。",
+    "moderate": "在关键位置清楚呈现风格，避免段段重复同一手法。",
+    "strong": "风格更鲜明，可在授权力度内重整句式与节奏，但不增加事实、情绪或立场。"
+  },
+  "rules": [
+    {
+      "dimension": "用词",
+      "instruction": "用准确、可感的名词和动词，减少抽象评价；不堆华丽形容词。",
+      "reason": "让原稿已有的细节承担表达。",
+      "exceptions": [
+        "专业术语和必要概述保留。"
+      ]
+    },
+    {
+      "dimension": "节奏",
+      "instruction": "在关键动作和情绪处调整句长、停顿与留白，背景可简述；不一律短句化。",
+      "reason": "形成适合内容的阅读节奏。",
+      "exceptions": [
+        "用户要求轻改时不大幅重排段落。"
+      ]
+    },
+    {
+      "dimension": "修辞",
+      "instruction": "可使用不改变原意的轻度比喻，优先延续原稿已有意象；只描写原稿确有的物件、环境、动作和感受。",
+      "reason": "增加表达层次而不虚构现场。",
+      "exceptions": [
+        "缺少具体材料时保留朴素表达，不凭空补感官细节。"
+      ]
+    },
+    {
+      "dimension": "避免",
+      "instruction": "避免伪金句、硬升华、每段反问，以及把普通经历写成宏大命运。",
+      "reason": "保留作者真实语气。",
+      "exceptions": [
+        "原稿有明确、有效的文学修辞时保留。"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "before": "我很想母亲。她的信我读完了。我把信折好放回抽屉。",
+      "after": "我读完母亲的信，折好，放回抽屉。我很想她。",
+      "why": "通过已有动作和感受的次序、停顿体现克制的文学节奏，没有新增场景。"
+    }
+  ],
+  "sources": [
+    {
+      "type": "editorial_seed",
+      "reference": "vivi 0.4.0-beta 自拟通用编辑规则与示例",
+      "evidence_status": "provisional"
+    }
+  ],
+  "notes": "这是可用于初步润色的通用起始档案，尚非用户语料蒸馏结果。后续可用真实反馈升级。"
+}
