@@ -1,0 +1,8 @@
+interface:
+  display_name: vivi
+  short_description: 为简体中文稿件去除模板腔，理顺结构、调整表达，呈现真实情感与个人文风。
+  default_prompt: 请使用 $vivi 润色下面的简体中文稿件，去 AI 味、改善结构和表达，保留原意，直接给出终稿。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.png
+policy:
+  allow_implicit_invocation: true
