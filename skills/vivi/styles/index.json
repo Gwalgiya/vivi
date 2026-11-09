@@ -9,7 +9,7 @@
         "文学化"
       ],
       "path": "literary.json",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "active"
     },
     {
@@ -20,7 +20,7 @@
         "幽默风趣"
       ],
       "path": "humorous.json",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "status": "active"
     }
   ]
