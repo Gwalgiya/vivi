@@ -1,5 +1,7 @@
 # vivi
 
+![vivi 简体中文润色 Skill，黄色玄凤鹦鹉用一组改稿对照展示如何保留作者口吻。](docs/assets/vivi-readme.webp)
+
 面向简体中文稿件的编辑 Skill，当前版本为 **0.5.0-beta**。
 
 ## 功能
